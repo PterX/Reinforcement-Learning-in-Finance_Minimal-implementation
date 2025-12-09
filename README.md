@@ -1,4 +1,4 @@
-# Reinforcement-Learning-in-Finance
+# Reinforcement-Learning-in-Finance_Minimal-implementation
 **股票交易强化学习（PPO + LSTM/残差网络）**
 
 这是一个基于强化学习（PPO，近端策略优化）与 LSTM 残差网络的单只股票日内/日间交易模拟与训练仓库。包含数据获取、预处理、环境封装、训练/测试脚本与结果可视化分析工具，方便在本地复现训练流程并将模型输出记录到 `log/` 与 `model/`。
